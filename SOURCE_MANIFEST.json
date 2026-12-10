@@ -1,0 +1,21 @@
+{
+  "source": "Impulse source repository",
+  "git_head": "baddf4df168f5d578fbb242b3eb5fd3ae1540108",
+  "note": "Hashes identify effective source files, including existing uncommitted changes. Product components are compiled directly; browser-only adaptations are documented in README.",
+  "files": {
+    "resources/admin/src/main.js": "85206c1386accf13be7152f114937d40103d785e914b86726b7b080e2f9fa94e",
+    "resources/admin/src/layouts/MainLayout.vue": "d8956aa10f451532927cd3022aaee8aff4d2e63ad81b0b517ff68fb4d8a2c7e0",
+    "resources/admin/src/pages/PagesListPage.vue": "c00c63c8cf3884dc5e923408d856a6034358755ef98066987dbf6872102893e8",
+    "resources/admin/src/pages/PageEditorPage.vue": "abad5349013d14029a8872575213795d915cab43b15675c051e49a9a9538e11e",
+    "resources/admin/src/pages/SettingsPage.vue": "585093d3bfb71acdc171cf82b9fc6b867d4af408d111df958a0c84acc5b69570",
+    "resources/admin/src/pages/GalleriesPage.vue": "d59fb31436408ce5fe8f14b5726b135772ef9861361dafc3c793825e3ae91aac",
+    "resources/admin/src/pages/MediaPage.vue": "72d2068824de28014f55a237dc65d78940cd00d4011a232c44965d17ae19a436",
+    "resources/kiosk/src/main.js": "f2954eb90395a4608be73311d3574b5987f4efae1c5f946d5faeff93727ac639",
+    "resources/kiosk/src/layouts/KioskLayout.vue": "79c66e9c491551a945fe1973fc286a25cde7406aa396538058b12c8e2698227b",
+    "resources/kiosk/src/pages/HomePage.vue": "d1e9993815fc77c3e5f3ebc4a0217684ccd384bf75f6a743e3ebbd6b63cc0d11",
+    "resources/kiosk/src/pages/PageView.vue": "1ceebf7c67e2d92ffc90f2c02bfb1c5c3cc7eaf7d50e9675b7d097a059394422",
+    "resources/kiosk/src/components/home/ClassicHome.vue": "55c5b1d9b18d7c099d74567ab88f76bb680273490f47d492ece35b50c774d162",
+    "resources/admin/tailwind.config.js": "dd60f6b4f01cb5f19fbd0ba0a746b3a638fdae75608a47bdf3086729abb54e28",
+    "resources/kiosk/tailwind.config.js": "26895d96c0eac1f06238b1ada355ea09129981cc1190aaf03eb87ebadbe0ff99"
+  }
+}
