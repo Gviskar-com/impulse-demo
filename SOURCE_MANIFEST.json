@@ -1,21 +1,34 @@
 {
   "source": "Impulse source repository",
   "git_head": "baddf4df168f5d578fbb242b3eb5fd3ae1540108",
-  "note": "Hashes identify effective source files, including existing uncommitted changes. Product components are compiled directly; browser-only adaptations are documented in README.",
+  "note": "Hashes identify effective source files, including existing uncommitted changes. Product interfaces compile directly; browser-only adaptations and PDF fallback are documented in README.",
   "files": {
     "resources/admin/src/main.js": "85206c1386accf13be7152f114937d40103d785e914b86726b7b080e2f9fa94e",
     "resources/admin/src/layouts/MainLayout.vue": "d8956aa10f451532927cd3022aaee8aff4d2e63ad81b0b517ff68fb4d8a2c7e0",
     "resources/admin/src/pages/PagesListPage.vue": "c00c63c8cf3884dc5e923408d856a6034358755ef98066987dbf6872102893e8",
     "resources/admin/src/pages/PageEditorPage.vue": "abad5349013d14029a8872575213795d915cab43b15675c051e49a9a9538e11e",
     "resources/admin/src/pages/SettingsPage.vue": "585093d3bfb71acdc171cf82b9fc6b867d4af408d111df958a0c84acc5b69570",
-    "resources/admin/src/pages/GalleriesPage.vue": "d59fb31436408ce5fe8f14b5726b135772ef9861361dafc3c793825e3ae91aac",
-    "resources/admin/src/pages/MediaPage.vue": "72d2068824de28014f55a237dc65d78940cd00d4011a232c44965d17ae19a436",
+    "resources/admin/src/pages/NewsPage.vue": "69383fd568f1417024243dc7e829164b2fa47063e6921b251d4997008479288d",
+    "resources/admin/src/pages/MenuPage.vue": "29890499afbf0e0305337a04c00bedfcc73de8ce8bc20c7900510522e362a0ec",
+    "resources/admin/src/pages/ContactsPage.vue": "7a7c03d7313f8a73dbcb54e5a24faf965c558b224061ed9b1f05537d1d71cfd6",
+    "resources/admin/src/pages/DocumentsPage.vue": "6e5a0a45633f8dced6fb3f8ca2c78b7c967605d03e4c3a1b5ffe13d31476c383",
+    "resources/admin/src/pages/TickerPage.vue": "0f2df18330bb326c060c0302ce4dcba4c17df1965a1447cffedccf5b7732027a",
+    "resources/admin/src/pages/SlidersPage.vue": "9a972e4f8dc7c769f94f4101248640de41d8042384bf00e79d6366ee650e5962",
     "resources/kiosk/src/main.js": "f2954eb90395a4608be73311d3574b5987f4efae1c5f946d5faeff93727ac639",
     "resources/kiosk/src/layouts/KioskLayout.vue": "79c66e9c491551a945fe1973fc286a25cde7406aa396538058b12c8e2698227b",
     "resources/kiosk/src/pages/HomePage.vue": "d1e9993815fc77c3e5f3ebc4a0217684ccd384bf75f6a743e3ebbd6b63cc0d11",
     "resources/kiosk/src/pages/PageView.vue": "1ceebf7c67e2d92ffc90f2c02bfb1c5c3cc7eaf7d50e9675b7d097a059394422",
+    "resources/kiosk/src/components/ui/DocViewer.vue": "f69282cc69b35273bf54549a88a69520230f722162b641beab7f0510e492dedd",
     "resources/kiosk/src/components/home/ClassicHome.vue": "55c5b1d9b18d7c099d74567ab88f76bb680273490f47d492ece35b50c774d162",
     "resources/admin/tailwind.config.js": "dd60f6b4f01cb5f19fbd0ba0a746b3a638fdae75608a47bdf3086729abb54e28",
     "resources/kiosk/tailwind.config.js": "26895d96c0eac1f06238b1ada355ea09129981cc1190aaf03eb87ebadbe0ff99"
+  },
+  "demo_files": {
+    "transport.mjs": "59384022241def70603768c251794cbe0f71071093b904464d94f02a0d67b24e",
+    "DemoPdfViewer.vue": "51c4df81f3d09a8e954fa1f92e8be924cf48fd4a2b9b6f80aee61fab47bca289",
+    "entry-admin.mjs": "821d26492a1f47ad9ed25a6132ee6b3cf8955558e9918231b53719561668edbb",
+    "entry-kiosk.mjs": "ccd400c404f4b55b94e963cb6f56355bd242ed121b6511b861c8f1f0aad93840",
+    "vite.config.mjs": "83c33dc19fa979e2d8557b8d8efc201e9454b5042842f635409b6c02d5899ca4",
+    "index.html": "8a2bfcd07d4fe8733f51b5bc00002479f8e93bb87cd82bb1d960c22de5f0e242"
   }
 }
